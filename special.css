@@ -21,5 +21,76 @@
   color: #fff;
   padding: 8px 30px;
   font-size: 1.2rem;
-  border-radius: 4px;
+}
+
+:root {
+  --bg-page: #faf7f2;       
+  --bg-card: #ffffff;       
+  --text-main: #4a4036;     
+  --text-muted: #7d6f62;    
+  --accent: #b88b62;        
+  --accent-soft: #efe6dc;   
+  --radius-lg: 18px;
+  --radius-sm: 8px;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 18px;
+  padding-bottom: 12px;
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--text-main);
+}
+
+h2::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 22px;
+  background-color: var(--accent);
+  flex-shrink: 0;
+}
+
+p {
+  margin: 0 0 16px;
+  font-size: 0.98rem;
+  color: var(--text-main);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+a:hover {
+  color: var(--text-main);
+}
+
+.kodawari-photo {
+  float: right;
+  width: 240px;
+  max-width: 40%;
+  margin: 0 0 16px 24px;
+}
+
+.kodawari-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(74, 64, 54, 0.07);
+}
+
+h2 {
+  clear: both;
 }
