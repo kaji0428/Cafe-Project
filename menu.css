@@ -1,9 +1,47 @@
-.menu-img{
+.menu-section{
     display: flex;
+    margin-bottom: 50px;
+}
+.menu-list{
+    display: flex;
+    gap: 35px 40px;
+    flex: 1;
+}
+.menu-item{
+    text-align: center;
+}
+.menu-img{
     padding-bottom: 5px;
     margin-bottom: 10px;
 }
 .menu-img img{
-    width: 50%;
-    padding: auto;
+    width: 75%;
+}
+.menu-name{
+    font-size: 16px;
+    font-weight: 600;
+}
+.drink-list{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-content: start;
+    gap: 14px;
+    padding: 0 5%;
+    flex: 1;
+}
+.drink-item{
+    display: grid;
+    grid-template-columns: 130px auto;
+    align-items: baseline;
+    row-gap: 0;
+}
+.drink-item p{
+    margin: 0;
+}
+.drink-price{
+    text-align: right;
+}
+.drink-type{
+    grid-column: 1 / -1;
+    font-size: 12px;
 }
