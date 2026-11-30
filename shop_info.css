@@ -1,0 +1,49 @@
+/* main内の見出し（h1）の余白調整 */
+main h1 {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* 白いカード枠 */
+.shop-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+/* 紹介文 */
+.shop-lead {
+  margin-bottom: 30px;
+  color: #5a4a42;
+}
+
+/* 見出し（h2） */
+.shop-section h2 {
+  font-size: 20px;
+  color: #5a4a42;
+  border-left: 4px solid #8c7056;
+  padding-left: 12px;
+  margin-bottom: 16px;
+}
+
+/* 店舗情報の表 */
+.shop-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.shop-table th,
+.shop-table td {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 14px 12px;
+  text-align: left;
+}
+
+.shop-table th {
+  width: 30%;
+  background-color: #f3efe9;
+  color: #5a4a42;
+}
