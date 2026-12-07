@@ -1,12 +1,23 @@
+.title{
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.menu-kinds{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
 .menu-section{
     margin-bottom: 50px;
 }
 .menu-list{
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 35px 40px;
-    flex: 1;
 }
 .menu-item{
+    width: 250px;
     text-align: center;
 }
 .menu-img{
@@ -16,6 +27,7 @@
 .menu-img img{
     width: 250px;
     height: 200px;
+    border: 2px solid #5a4a42;
 }
 .menu-name{
     font-size: 16px;
