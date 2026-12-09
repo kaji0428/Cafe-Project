@@ -87,3 +87,8 @@
 .about-link:hover {
   opacity: 0.7;
 }
+
+.member-list {
+  font-size: 20px;
+  line-height: 2;
+}
