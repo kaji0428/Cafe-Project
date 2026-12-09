@@ -4,16 +4,30 @@
     text-align: center;
     height: auto;
     width: 500px;
+    border-radius: 12px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.menu2{
+   width: fit-content; margin: 0 auto;
+}
+.menu2 p{
+  font-size: 32px;
 }
 
-h1,h2{
+h1{
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+h2{
   text-align: center;
 }
 
 /* 親要素：カードを5列で並べる設定 */
 .service-list {
   display: grid;
-  grid-template-columns: repeat(5, 1fr); /* 均等な幅で5列に並べる */
+  grid-template-columns: repeat(4, 1fr); /* 均等な幅で4列に並べる */
   gap: 30px 20px; /* 上下の余白30px、左右の余白20px */
   list-style: none; /* リストの黒丸（・）を消す */
   padding: 0;
@@ -48,12 +62,12 @@ h1,h2{
 .section-title {
   text-align: center;
   font-size: 24px;
-  color: #5a4a42; /* 見出しに近い落ち着いたブラウン */
+  color: #5a4a42;
   margin-bottom: 30px;
 }
 
 .info-box {
-  background-color: #faf7f2; /* 優しいクリーム色 */
+  background-color: #faf7f2;
   border: 1px solid #e6dfd5;
   border-radius: 8px;
   padding: 30px 40px;
